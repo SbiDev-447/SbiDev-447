@@ -5,11 +5,11 @@
 
 _Hola, soy Sebastian Briceño también conocido como SbiDev_
 
-**📜 Técnico Superior en Informática - 📚 Aprendiz FullStack** <br> **⚙️ Apasionado por la Arquitectura de Software, el Diseño y el Código Bien Estructurado ✒️**
+**🎓 Técnico Superior en Informática · 💻 FullStack Developer · IA Architect** <br> **⚙️ +3 años desarrollando productos Web, Desktop y CLI · Arquitectura de Software y Diseño de Producto**
 
 ~Amante del Café y el Arte ☕ <br> 🇻🇪
 
-[![Portfolio-Vanilla](https://img.shields.io/badge/Portfolio--Vanilla-Mi_Portfolio_Web-2ECC71?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/SbiDev-447/Portfolio-Vanilla)
+[![Portfolio-Web](https://img.shields.io/badge/Portfolio--Web-Demo_en_vivo-2ECC71?style=for-the-badge&logo=html5&logoColor=white)](https://sbidev-447.github.io/Portfolio-Vanilla/)
 </div>
 
 ---
@@ -19,6 +19,8 @@ _Hola, soy Sebastian Briceño también conocido como SbiDev_
 | Proyecto | Descripción | |
 | --- | --- | --- |
 | **📊 [NominaSystem](https://github.com/SbiDev-447/NominaSystem)** | Sistema de Gestión de Nómina. SPA con Node.js, Express y JS vanilla. | ![Stars](https://img.shields.io/github/stars/SbiDev-447/NominaSystem?style=flat-square&label=%E2%AD%90) |
+| **📝 [FulgenciaRegister-SPA](https://github.com/SbiDev-447/FulgenciaRegister-SPA)** | SPA de inscripción estudiantil con JavaScript vanilla, API REST en Express y MariaDB en Docker. | |
+| **📻 [SbiRadio](https://github.com/SbiDev-447/SbiRadio)** | Landing de una emisora comunitaria con reproductor web minimalista. [Demo](https://sbidev-447.github.io/SbiRadio/) | |
 | **🎨 TurtleGlassesTheme** | Suite de temas personalizados | |
 | ↳ [TurtleGlasses-GTK](https://github.com/SbiDev-447/TurtleGlasses-GTK) | Tema GTK (Light Schema) | ![Stars](https://img.shields.io/github/stars/SbiDev-447/TurtleGlasses-GTK?style=flat-square&label=%E2%AD%90) |
 | ↳ [TurtleGlassesVSCode](https://github.com/SbiDev-447/TurtleGlassesVSCode) | Tema Personalizado para VSCode | ![Stars](https://img.shields.io/github/stars/SbiDev-447/TurtleGlassesVSCode?style=flat-square&label=%E2%AD%90) |

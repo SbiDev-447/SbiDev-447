@@ -9,7 +9,7 @@ _Hola, soy Sebastian Briceño también conocido como SbiDev_
 
 ~Amante del Café y el Arte ☕ <br> 🇻🇪
 
-[![Portfolio-Web](https://img.shields.io/badge/Portfolio--Web-Landign-2ECC71?style=for-the-badge&logo=html5&logoColor=white)](https://sbidev-portfolio.pages.dev/)
+[![Portfolio-Web](https://img.shields.io/badge/Portfolio--Web-Landing-2ECC71?style=for-the-badge&logo=html5&logoColor=white)](https://sbidev-portfolio.pages.dev/)
 </div>
 
 ---

@@ -20,7 +20,7 @@ _Hola, soy Sebastian Briceño también conocido como SbiDev_
 | --- | --- | --- |
 | **📊 [NominaSystem](https://github.com/SbiDev-447/NominaSystem)** | Sistema de Gestión de Nómina. SPA con Node.js, Express y JS vanilla. | ![Stars](https://img.shields.io/github/stars/SbiDev-447/NominaSystem?style=flat-square&label=%E2%AD%90) |
 | **📝 [FulgenciaRegister-SPA](https://github.com/SbiDev-447/FulgenciaRegister-SPA)** | SPA de inscripción estudiantil con JavaScript vanilla, API REST en Express y MariaDB en Docker. | ![Stars](https://img.shields.io/github/stars/SbiDev-447/FulgenciaRegister-SPA?style=flat-square&label=%E2%AD%90) |
-| **📻 [SbiRadio](https://github.com/SbiDev-447/SbiRadio)** | Landing de una emisora comunitaria con reproductor web minimalista. [Demo](https://sbidev-447.github.io/SbiRadio/) | ![Stars](https://img.shields.io/github/stars/SbiDev-447/SbiRadio?style=flat-square&label=%E2%AD%90) |
+| **📻 [SbiRadio](https://github.com/SbiDev-447/SbiRadio)** | Landing de mi emisora comunitaria 100% gpl con reproductor web minimalista. [Demo](https://sbidev-447.github.io/SbiRadio/) | ![Stars](https://img.shields.io/github/stars/SbiDev-447/SbiRadio?style=flat-square&label=%E2%AD%90) |
 | **🎨 TurtleGlassesTheme** | Suite de temas personalizados | |
 | ↳ [TurtleGlasses-GTK](https://github.com/SbiDev-447/TurtleGlasses-GTK) | Tema GTK (Light Schema) | ![Stars](https://img.shields.io/github/stars/SbiDev-447/TurtleGlasses-GTK?style=flat-square&label=%E2%AD%90) |
 | ↳ [TurtleGlassesVSCode](https://github.com/SbiDev-447/TurtleGlassesVSCode) | Tema Personalizado para VSCode | ![Stars](https://img.shields.io/github/stars/SbiDev-447/TurtleGlassesVSCode?style=flat-square&label=%E2%AD%90) |
